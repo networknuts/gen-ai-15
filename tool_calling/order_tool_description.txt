@@ -1,0 +1,8 @@
+This tool provides e-commerce order details of a given user.
+It requires a user id which is used to fetch the latest order data 
+of that user.
+
+It provides the following information:
+- ordered item name
+- delivery date of the order 
+- status of the delivery 
